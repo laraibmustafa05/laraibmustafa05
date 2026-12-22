@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C0392B&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+blue_teamer;%24+cat+role.txt+%E2%86%92+cybersecurity+student;%24+tail+-f+auth.log+%E2%86%92+watching+for+anomalies;%24+find+.+-name+%22root_cause%22" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C0392B&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+Laraib+Mustafa;%24+cat+role.txt+%E2%86%92+cybersecurity+student;%24+tail+-f+auth.log+%E2%86%92+watching+for+anomalies;%24+find+.+-name+%22root_cause%22" alt="Typing animation"/>
 
 <br><br>
 
